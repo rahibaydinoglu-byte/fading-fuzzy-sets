@@ -8,6 +8,8 @@ The scripts reproduce or verify every number, table and figure in the article an
 
 Version 2.0 corresponds to the revised article (Sections 6–9, Appendix A, Supplementary Tables S1–S7, Fig. S1 and Section S2). Version 1.0 corresponds to an earlier version of the manuscript and is superseded.
 
+Archived copy of version 2.0: https://doi.org/10.6084/m9.figshare.35234263
+
 ## Contents
 
 | File | Reproduces | Output |
