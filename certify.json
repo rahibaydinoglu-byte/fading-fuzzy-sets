@@ -1,0 +1,147 @@
+{
+ "theorem4": [
+  {
+   "approx_root": 0.018124692324961434,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  },
+  {
+   "approx_root": 3.8918202520888854,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  }
+ ],
+ "corollary3_n3": [
+  {
+   "approx_root": 0.16850160765561228,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  },
+  {
+   "approx_root": 0.24016883685512463,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  },
+  {
+   "approx_root": 0.0687325520672149,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  },
+  {
+   "approx_root": 0.2625053734984837,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  },
+  {
+   "approx_root": 0.27376906550422236,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  },
+  {
+   "approx_root": 3.2472618095356567,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  }
+ ],
+ "corollary3_n4": [
+  {
+   "approx_root": 0.030868926606721952,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  },
+  {
+   "approx_root": 0.1623087289553565,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  },
+  {
+   "approx_root": 0.10431385016739743,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  },
+  {
+   "approx_root": 13.578205662170296,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  },
+  {
+   "approx_root": 0.10657789211797375,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  },
+  {
+   "approx_root": 2.084317082966825,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  },
+  {
+   "approx_root": 0.07723409143492671,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  },
+  {
+   "approx_root": 3.983426781124941,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  },
+  {
+   "approx_root": 0.07631328511942756,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  },
+  {
+   "approx_root": 0.6199853931946272,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  },
+  {
+   "approx_root": 0.08641983611040525,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  },
+  {
+   "approx_root": 27.48948883467948,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  }
+ ],
+ "theorem5": [
+  {
+   "approx_root": 0.5574448007271982,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  },
+  {
+   "approx_root": 3.936024458177093,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  },
+  {
+   "approx_root": 21.356283901598655,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  },
+  {
+   "approx_root": 137.01868022370607,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  }
+ ],
+ "theorem7_printed": [
+  {
+   "approx_root": 0.19985019273952118,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  },
+  {
+   "approx_root": 1.5026741481386732,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  },
+  {
+   "approx_root": 7.987228156796169,
+   "bracket_rel_halfwidth": 1e-06,
+   "certified": true
+  }
+ ]
+}

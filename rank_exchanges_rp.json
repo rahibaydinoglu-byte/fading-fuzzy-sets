@@ -1,0 +1,112 @@
+[
+ {
+  "dataset": "Bitcoin OTC",
+  "n0=10": {
+   "theta": [
+    0.42662707557767665,
+    10.0,
+    0.005057934978532425,
+    0.4446540261676612
+   ],
+   "test": {
+    "logloss": 0.27486104154479635,
+    "brier": 0.07241663757086252,
+    "auc": 0.8598299349770084
+   },
+   "rank_exchanges": {
+    "bound_check_aging_le_N_plus_1": true,
+    "bound_check_total_le_3N_plus_2": true,
+    "users": 623,
+    "pairs": 193753,
+    "intervals": 10656,
+    "aging_exchanges": 75991,
+    "jump_exchanges": 487993,
+    "pairs_with_aging_exchange": 55109,
+    "max_aging_exchanges_per_pair": 9,
+    "fine_grid_max_zeros_per_interval": 1,
+    "fine_grid_checked": 2000
+   }
+  },
+  "n0=2": {
+   "theta": [
+    0.4452714686145757,
+    2.0,
+    0.004853688007487959,
+    0.45004514115119343
+   ],
+   "test": {
+    "logloss": 0.2770146438203416,
+    "brier": 0.07249835614197511,
+    "auc": 0.8505795557747484
+   },
+   "rank_exchanges": {
+    "bound_check_aging_le_N_plus_1": true,
+    "bound_check_total_le_3N_plus_2": true,
+    "users": 623,
+    "pairs": 193753,
+    "intervals": 10656,
+    "aging_exchanges": 61130,
+    "jump_exchanges": 541433,
+    "pairs_with_aging_exchange": 45215,
+    "max_aging_exchanges_per_pair": 9,
+    "fine_grid_max_zeros_per_interval": 1,
+    "fine_grid_checked": 2000
+   }
+  }
+ },
+ {
+  "dataset": "Bitcoin Alpha",
+  "n0=10": {
+   "theta": [
+    0.5110354899804755,
+    10.0,
+    0.006902481101170243,
+    0.362929455840912
+   ],
+   "test": {
+    "logloss": 0.2858430182254632,
+    "brier": 0.06995517313210102,
+    "auc": 0.8017580963174508
+   },
+   "rank_exchanges": {
+    "bound_check_aging_le_N_plus_1": true,
+    "bound_check_total_le_3N_plus_2": true,
+    "users": 426,
+    "pairs": 90525,
+    "intervals": 847,
+    "aging_exchanges": 45461,
+    "jump_exchanges": 248737,
+    "pairs_with_aging_exchange": 32301,
+    "max_aging_exchanges_per_pair": 7,
+    "fine_grid_max_zeros_per_interval": 1,
+    "fine_grid_checked": 2000
+   }
+  },
+  "n0=2": {
+   "theta": [
+    0.5343989314208074,
+    2.0,
+    0.007130260858437289,
+    0.37284743251004926
+   ],
+   "test": {
+    "logloss": 0.2917344993650156,
+    "brier": 0.0700951221409573,
+    "auc": 0.7784361612510086
+   },
+   "rank_exchanges": {
+    "bound_check_aging_le_N_plus_1": true,
+    "bound_check_total_le_3N_plus_2": true,
+    "users": 426,
+    "pairs": 90525,
+    "intervals": 847,
+    "aging_exchanges": 41179,
+    "jump_exchanges": 273646,
+    "pairs_with_aging_exchange": 29042,
+    "max_aging_exchanges_per_pair": 9,
+    "fine_grid_max_zeros_per_interval": 1,
+    "fine_grid_checked": 2000
+   }
+  }
+ }
+]

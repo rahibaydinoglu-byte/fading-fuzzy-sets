@@ -7,3 +7,6 @@ authors:
     orcid: "https://orcid.org/0000-0002-3998-7901"
     affiliation: "Baku Business University"
 license: MIT
+version: "2.0.0"
+date-released: "2026-12-06"
+repository-code: "https://github.com/rahibaydinoglu-byte/fading-fuzzy-sets"

@@ -1,6 +1,5 @@
-"""Figures 1-3 in the format required by Fuzzy Optimization and Decision Making:
-119 mm wide, sans-serif lettering (Arial-compatible Liberation Sans) of 8-10 pt,
-lines >= 0.3 pt, information readable in black and white, EPS with embedded fonts."""
+"""Figures of the manuscript: Fig. 1 and Fig. 2 (main text) and Fig. S1 (Supplementary material, saved as Fig3).
+Outputs EPS, PDF and PNG files."""
 import json, numpy as np, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
 from scipy.special import expit, logit

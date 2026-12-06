@@ -1,4 +1,4 @@
-"""Empirical study for 'Fading fuzzy sets' (Section 10 of the manuscript).
+"""Empirical study for 'Fading fuzzy sets' (Section 9 of the manuscript).
 
 Data: SNAP Bitcoin OTC and Bitcoin Alpha trust networks (Kumar et al., 2016).
 Each row: rater, ratee, rating in [-10, 10] \\ {0}, unix time.
