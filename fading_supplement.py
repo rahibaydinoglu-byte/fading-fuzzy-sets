@@ -1,5 +1,5 @@
 """Supplementary code for 'Fading fuzzy sets' manuscript.
-Reproduces every number, table and figure in the paper. Seeds fixed.
+Reproduces the theoretical examples and Monte Carlo checks of Sections 6 and 8, Appendix A and Supplementary Section S2. Seeds fixed.
 Run: python fading_supplement.py   (numpy, scipy, mpmath, matplotlib)"""
 import json, numpy as np, mpmath as mp
 from scipy.special import expit, logit
@@ -15,7 +15,7 @@ def t_hit(g, p, d, a, h):   # time at which grade reaches level a (Corollary: ti
     return np.log((h(g) - h(p)) / (h(a) - h(p))) / d
 ident = lambda u: u
 
-# ---------- Section 9: illustrative example ----------
+# ---------- Section 8: illustrative example (Table 3, crossing times) ----------
 X = {"x1": (.95, .05, .10), "x2": (.70, .30, .02), "x3": (.40, .35, .01),
      "x4": (.60, .05, .05), "x5": (.85, .05, .03)}
 T = [0, 24, 72]
@@ -63,10 +63,10 @@ OUT["four_crossing"] = {"A_linear": [float(gA), float(pA), float(a)], "B_log": [
 
 # ---------- Monte Carlo checks (Appendix A) ----------
 rng = np.random.default_rng(20261023)
-s = np.concatenate([np.geomspace(1e-6, 1, 3000), np.linspace(1, 300, 3000)[1:]])
+s = np.concatenate([np.geomspace(1e-6, 1, 3000), np.geomspace(1, 1e5, 9000)[1:]])
 def count(D):
     sg = np.sign(D); return np.sum(sg[:, 1:] * sg[:, :-1] < 0, axis=1)
-N, B = 100000, 5000
+N, B = 100000, 1000
 mx = {"RR": 0, "RR_eq": 0, "DR": 0, "DD": 0, "lin_vs_log": 0}
 for _ in range(N // B):
     zA, zB, cA, cB = rng.normal(0, 2, (4, B, 1)); dA, dB = np.exp(rng.uniform(np.log(1e-2), np.log(1e2), (2, B, 1)))
@@ -80,11 +80,11 @@ for _ in range(N // B):
     mx["lin_vs_log"] = max(mx["lin_vs_log"], count(lin(g1, p1, dA, s) - lgt(g2, p2, dB, s)).max())
 OUT["monte_carlo"] = {"pairs_per_case": N, "seed": 20261023, "max_crossings": {k: int(v) for k, v in mx.items()}}
 
-# ---------- Remark: beta-reputation aging is not a grade-only semigroup ----------
+# ---------- Remark 4: beta-reputation aging is not a grade-only semigroup ----------
 E = lambda r, s_: (r + 1) / (r + s_ + 2)
 OUT["beta_reputation"] = {"before": [E(1, 0), E(3, 1)], "after_halving": [E(.5, 0), E(1.5, .5)]}
 
-# ---------- Section 7: convexity counterexample ----------
+# ---------- Supplementary Section S2, Example S1: convexity counterexample ----------
 x = np.linspace(-5, 15, 20001); f = .5 * np.exp(-x ** 2) + .5 * np.exp(-(x - 10) ** 2)
 OUT["convexity_counterexample"] = {"f(0)": float(f[np.argmin(abs(x))]), "f(10)": float(f[np.argmin(abs(x - 10))]),
                                    "f(5)": float(f[np.argmin(abs(x - 5))])}

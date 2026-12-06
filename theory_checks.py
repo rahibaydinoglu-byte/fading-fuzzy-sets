@@ -26,10 +26,10 @@ for _ in range(N//B):
 OUT["n3_search"]={"triples":N,"max_total_exchanges":best[0],"count_total6":found,"example":best[1]}
 print(OUT["n3_search"])
 # ---- opposite-direction check and near-tie diagnostics for mixed rule (lin vs log)
-s=np.concatenate([np.geomspace(1e-6,1,3000),np.linspace(1,300,3000)[1:]])
+s=np.concatenate([np.geomspace(1e-6,1,3000),np.geomspace(1,1e5,9000)[1:]])
 lin=lambda g,p,d,t:p+(g-p)*np.exp(-d*t); lgt=lambda g,p,d,t:expit(logit(p)+(logit(g)-logit(p))*np.exp(-d*t))
 def cnt(D): sg=np.sign(D); return np.sum(sg[:,1:]*sg[:,:-1]<0,axis=1)
-opp_max=0; same3=[]; Nm=100000; Bm=5000; hist=np.zeros(5,int)
+opp_max=0; same3=[]; Nm=100000; Bm=1000; hist=np.zeros(5,int)
 for _ in range(Nm//Bm):
     g1,p1,g2,p2=rng.uniform(1e-3,1-1e-3,(4,Bm,1)); dA,dB=np.exp(rng.uniform(np.log(1e-2),np.log(1e2),(2,Bm,1)))
     c=cnt(lin(g1,p1,dA,s)-lgt(g2,p2,dB,s)); hist+=np.bincount(c,minlength=5)[:5]
